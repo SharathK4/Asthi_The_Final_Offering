@@ -3,15 +3,27 @@
 **A cinematic VR pilgrimage for Meta Quest 3S.**
 Light a lantern with your own hands, read a falling moon as your only clock, and walk a fog-drowned world to a door of light.
 
-![Title screen](Docs/images/title.jpg)
+![Title](Docs/images/01_title.jpg)
+
+![The story: The Drought, Dadhichi, The Giving, The Forge, Vritra, The First River](Docs/images/02_story.jpg)
+
+![The opening: a pilgrim kneels in the fog beside a dying lantern](Docs/images/03_opening.jpg)
+
+<table>
+  <tr>
+    <td width="33%"><img src="Docs/images/04_shrine.jpg" alt="The shrine"><br><sub><b>The Shrine</b>: plant the staff, kneel, rest</sub></td>
+    <td width="33%"><img src="Docs/images/05_maze.jpg" alt="The maze"><br><sub><b>The Maze</b>: follow the rare golden bees</sub></td>
+    <td width="33%"><img src="Docs/images/06_first_gate.jpg" alt="The first gate"><br><sub><b>The First Gate</b>: walk into the light</sub></td>
+  </tr>
+  <tr>
+    <td width="33%"><img src="Docs/images/07_temple.jpg" alt="The temple"><br><sub><b>The Temple</b>: the bow and the sword await</sub></td>
+    <td width="33%"><img src="Docs/images/08_sealed_door.jpg" alt="The sealed door"><br><sub><b>The Three Seals</b>: a door of light opens</sub></td>
+    <td width="33%"><img src="Docs/images/09_vritra.jpg" alt="Vritra"><br><sub><b>Vritra</b>: the serpent who swallowed the rivers</sub></td>
+  </tr>
+</table>
 
 No HUD. No score counter. No music under gameplay. Just wind, footsteps, a lantern and the moon.
 The theme is *minimalist cinematic surrealism*: heavy darkness, a narrow palette, and light that tells the story.
-
-| | |
-|---|---|
-| ![The moor](Docs/images/moor.jpg) | ![The maze](Docs/images/maze.jpg) |
-| ![The shrine](Docs/images/shrine.jpg) | ![The door](Docs/images/door.jpg) |
 
 ## The journey
 
