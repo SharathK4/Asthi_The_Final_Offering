@@ -1,0 +1,16 @@
+# Unity
+Unity/[Ll]ibrary/
+Unity/[Tt]emp/
+Unity/[Oo]bj/
+Unity/[Bb]uild*/
+Unity/[Ll]ogs/
+Unity/[Uu]ser[Ss]ettings/
+*.apk
+*.csproj
+*.sln
+# Python
+__pycache__/
+*.pyc
+# never commit keys
+.secrets/
+*.env
